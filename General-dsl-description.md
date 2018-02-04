@@ -40,14 +40,14 @@
 * =
 
 *Operations*
-* +
-* -
-* *
+* \+
+* \-
+* \*
 * /
 * ^
 
 *Comments*
-* # 
+* \# 
 
 Example program
 ```
