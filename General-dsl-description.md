@@ -1,0 +1,83 @@
+**Dynamic Systems DSL**
+
+*Methods*
+* eulers
+* rungekutta
+* print
+* println
+
+*Domain specific variable names*
+* dx
+* dy
+* dz
+* x
+* y
+* z
+* x0
+* y0
+* z0
+* t
+* t0
+* T
+
+*Math functions* (based on http://www.cplusplus.com/reference/cmath/)
+* sin
+* cos
+* tan
+* asin
+* acos
+* atan
+* log
+* log10
+* sqrt
+* cbrt
+
+
+*Constants*
+* e 
+
+*Assignment operation*
+* =
+
+*Operations*
+* +
+* -
+* *
+* /
+* ^
+
+*Comments*
+* # 
+
+Example program
+```
+#
+#  This is an example program written in dynamic systems dsl
+#  ...
+
+#
+
+x0 = 5 # x(0) = 5
+y0 = 2
+dx= 2 * sin(x) + t^2
+dy =2* atan(y) + t^2
+dz = 2 * z + e -  sin(z) + t^2
+z0 = 5523.98
+
+t0 = 0
+T = 500.23
+
+h = 0.5
+
+# time to solve!
+
+solutionX = eulers(dx, h)
+solutionY = eulers(dy, h)
+solutionZ = rungekutta(dz, h)
+
+print(solutionX)
+println("X solution: " + solutionX)
+
+exportcsv("res.csv")
+graph(solutionX, "resX.JSON")
+```
