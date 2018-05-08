@@ -28,13 +28,16 @@
 * acos
 * atan
 * log
+* log2
 * log10
+* exp
 * sqrt
 * cbrt
 
 
 *Constants*
 * e 
+* pi
 
 *Assignment operation*
 * =
